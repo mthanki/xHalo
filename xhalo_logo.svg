@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FF5C52" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#B9261E" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0D0A0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="haloGrad" x1="25%" y1="15%" x2="80%" y2="85%">
+      <stop offset="0%" stop-color="#FFA094"/>
+      <stop offset="48%" stop-color="#FF5C52"/>
+      <stop offset="100%" stop-color="#B9261E"/>
+    </linearGradient>
+    <linearGradient id="bladeGrad" x1="20%" y1="80%" x2="80%" y2="20%">
+      <stop offset="0%" stop-color="#C82D24"/>
+      <stop offset="55%" stop-color="#FF5C52"/>
+      <stop offset="100%" stop-color="#FFA89C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="108" height="108" fill="#0D0A0B"/>
+  <circle cx="54" cy="54" r="46" fill="url(#aura)"/>
+
+  <!-- Swept tapered eclipse halo ring -->
+  <path fill="url(#haloGrad)" d="M 54,24.5 C 70.3,24.5 83.5,37.7 83.5,54 C 83.5,64.8 77.6,74.3 68.8,79.4 C 75.5,73.9 79.6,65.3 79.2,55.8 C 78.6,41.6 67.2,30.2 53.0,29.6 C 43.3,29.2 34.6,33.7 29.2,40.9 C 34.0,31.2 43.3,24.5 54,24.5 Z"/>
+  <path fill="#FF5C52" fill-opacity="0.42" d="M 24.7,51.2 C 23.6,67.0 35.1,81.0 50.8,83.2 C 57.5,84.1 64.0,82.6 69.4,79.4 C 63.4,81.7 56.6,82.2 49.9,80.6 C 36.2,77.3 27.2,64.6 28.4,50.8 C 28.7,47.2 29.8,43.8 31.4,40.8 C 27.7,43.6 25.2,47.2 24.7,51.2 Z"/>
+
+  <!-- Sculpted backslash blade (ivory) -->
+  <path fill="#F4EEED" d="M 38.2,39.6 C 39.8,37.8 42.6,37.9 44.5,39.8 L 69.6,64.9 C 71.3,66.6 71.4,69.4 69.6,71.1 C 67.9,72.8 65.1,72.7 63.4,71.0 L 38.3,45.9 C 36.4,44.0 36.4,41.4 38.2,39.6 Z"/>
+
+  <!-- Clean overlap cutout slicing the ivory blade behind the coral blade -->
+  <path fill="#0D0A0B" d="M 42.9,57.3 L 55.9,44.3 L 65.1,53.5 L 52.1,66.5 Z"/>
+
+  <!-- Sculpted forward-slash blade (gradient coral-red) -->
+  <path fill="url(#bladeGrad)" d="M 38.4,65.0 L 63.5,39.9 C 65.4,38.0 68.1,37.9 69.8,39.7 C 71.6,41.5 71.4,44.2 69.5,46.1 L 44.4,71.2 C 42.5,73.1 39.8,73.2 38.1,71.4 C 36.3,69.6 36.5,66.9 38.4,65.0 Z"/>
+
+  <!-- Crisp inner specular edge on slash blade -->
+  <path fill="none" stroke="#FFD6D0" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round" d="M 41.8,66.8 L 65.8,42.8"/>
+
+  <!-- 4-point orbital glint spark -->
+  <path fill="#FFE6E2" d="M 73.0,26.8 Q 73.5,31.2 77.8,31.6 Q 73.5,32.0 73.0,36.4 Q 72.5,32.0 68.2,31.6 Q 72.5,31.2 73.0,26.8 Z"/>
+</svg>

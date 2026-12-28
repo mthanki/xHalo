@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XHalo</string>
+    <string name="tile_label">StandBy</string>
+    <string name="power_widget_label">XHalo Power</string>
+    <string name="power_widget_desc">Live charging watts, voltage, current and battery temperature</string>
+</resources>

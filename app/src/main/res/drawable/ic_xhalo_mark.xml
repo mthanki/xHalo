@@ -1,0 +1,76 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="68"
+    android:viewportHeight="68">
+    <group android:translateX="-20" android:translateY="-20">
+        <!-- Soft radial aura behind the mark -->
+        <path android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:centerX="54"
+                    android:centerY="52"
+                    android:gradientRadius="31"
+                    android:type="radial">
+                    <item android:color="#44FF5C52" android:offset="0.0" />
+                    <item android:color="#00FF5C52" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- Swept tapered eclipse halo crescent -->
+        <path android:pathData="M 54,24.5 C 70.3,24.5 83.5,37.7 83.5,54 C 83.5,64.8 77.6,74.3 68.8,79.4 C 75.5,73.9 79.6,65.3 79.2,55.8 C 78.6,41.6 67.2,30.2 53.0,29.6 C 43.3,29.2 34.6,33.7 29.2,40.9 C 34.0,31.2 43.3,24.5 54,24.5 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="78"
+                    android:endY="78"
+                    android:startX="30"
+                    android:startY="26"
+                    android:type="linear">
+                    <item android:color="#FFFFA094" android:offset="0.0" />
+                    <item android:color="#FFFF5C52" android:offset="0.48" />
+                    <item android:color="#FFB9261E" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path
+            android:fillAlpha="0.46"
+            android:fillColor="#FF5C52"
+            android:pathData="M 24.7,51.2 C 23.6,67.0 35.1,81.0 50.8,83.2 C 57.5,84.1 64.0,82.6 69.4,79.4 C 63.4,81.7 56.6,82.2 49.9,80.6 C 36.2,77.3 27.2,64.6 28.4,50.8 C 28.7,47.2 29.8,43.8 31.4,40.8 C 27.7,43.6 25.2,47.2 24.7,51.2 Z" />
+        <!-- Sculpted ivory backslash blade -->
+        <path
+            android:fillColor="#F4EEED"
+            android:pathData="M 38.2,39.6 C 39.8,37.8 42.6,37.9 44.5,39.8 L 69.6,64.9 C 71.3,66.6 71.4,69.4 69.6,71.1 C 67.9,72.8 65.1,72.7 63.4,71.0 L 38.3,45.9 C 36.4,44.0 36.4,41.4 38.2,39.6 Z" />
+        <!-- Clean overlap cutout slicing the ivory blade behind the coral blade -->
+        <path
+            android:fillColor="#0F0E10"
+            android:pathData="M 42.9,57.3 L 55.9,44.3 L 65.1,53.5 L 52.1,66.5 Z" />
+        <!-- Sculpted gradient coral-red forward-slash blade -->
+        <path android:pathData="M 38.4,65.0 L 63.5,39.9 C 65.4,38.0 68.1,37.9 69.8,39.7 C 71.6,41.5 71.4,44.2 69.5,46.1 L 44.4,71.2 C 42.5,73.1 39.8,73.2 38.1,71.4 C 36.3,69.6 36.5,66.9 38.4,65.0 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="70"
+                    android:endY="39"
+                    android:startX="38"
+                    android:startY="71"
+                    android:type="linear">
+                    <item android:color="#FFC82D24" android:offset="0.0" />
+                    <item android:color="#FFFF5C52" android:offset="0.52" />
+                    <item android:color="#FFFFA89C" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- Specular glint edge -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M 41.8,66.8 L 65.8,42.8"
+            android:strokeAlpha="0.55"
+            android:strokeColor="#FFD6D0"
+            android:strokeLineCap="round"
+            android:strokeWidth="1.2" />
+        <!-- 4-point orbital glint spark -->
+        <path
+            android:fillColor="#FFE6E2"
+            android:pathData="M 73.0,26.8 Q 73.5,31.2 77.8,31.6 Q 73.5,32.0 73.0,36.4 Q 72.5,32.0 68.2,31.6 Q 72.5,31.2 73.0,26.8 Z" />
+    </group>
+</vector>
