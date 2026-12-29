@@ -69,6 +69,7 @@ data class XHaloSettings(
     val useFahrenheit: Boolean = false,
     val showRawBatteryDebug: Boolean = false,
     val livePowerWidgetEnabled: Boolean = false,
+    val standByLiveBatteryPoll: Boolean = false,
     val enabledCards: List<WidgetCardType> = listOf(
         WidgetCardType.DATE,
         WidgetCardType.ALARM,

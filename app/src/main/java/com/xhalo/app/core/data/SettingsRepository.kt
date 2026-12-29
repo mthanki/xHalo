@@ -42,6 +42,7 @@ class SettingsRepository(private val context: Context) {
         val USE_FAHRENHEIT = booleanPreferencesKey("use_fahrenheit")
         val SHOW_RAW_BATTERY = booleanPreferencesKey("show_raw_battery")
         val LIVE_POWER_WIDGET = booleanPreferencesKey("live_power_widget")
+        val STANDBY_LIVE_BATTERY_POLL = booleanPreferencesKey("standby_live_battery_poll")
         val ENABLED_CARDS = stringPreferencesKey("enabled_cards")
         val CARD_ORDER = stringPreferencesKey("card_order")
         val SETUP_DISMISSED = booleanPreferencesKey("setup_dismissed")
@@ -99,6 +100,7 @@ class SettingsRepository(private val context: Context) {
             useFahrenheit = prefs[Keys.USE_FAHRENHEIT] ?: false,
             showRawBatteryDebug = prefs[Keys.SHOW_RAW_BATTERY] ?: false,
             livePowerWidgetEnabled = prefs[Keys.LIVE_POWER_WIDGET] ?: false,
+            standByLiveBatteryPoll = prefs[Keys.STANDBY_LIVE_BATTERY_POLL] ?: false,
             enabledCards = parsedEnabled,
             cardOrder = parsedOrder,
             setupBannerDismissed = prefs[Keys.SETUP_DISMISSED] ?: false
@@ -136,6 +138,7 @@ class SettingsRepository(private val context: Context) {
     suspend fun setUseFahrenheit(value: Boolean) = edit { it[Keys.USE_FAHRENHEIT] = value }
     suspend fun setShowRawBatteryDebug(value: Boolean) = edit { it[Keys.SHOW_RAW_BATTERY] = value }
     suspend fun setLivePowerWidgetEnabled(value: Boolean) = edit { it[Keys.LIVE_POWER_WIDGET] = value }
+    suspend fun setStandByLiveBatteryPoll(value: Boolean) = edit { it[Keys.STANDBY_LIVE_BATTERY_POLL] = value }
     suspend fun setSetupBannerDismissed(value: Boolean) = edit { it[Keys.SETUP_DISMISSED] = value }
 
     suspend fun toggleCard(card: WidgetCardType, enabled: Boolean) = edit { prefs ->

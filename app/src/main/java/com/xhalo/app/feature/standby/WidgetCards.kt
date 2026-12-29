@@ -313,6 +313,7 @@ fun NextAlarmWidgetCard(
 @Composable
 fun BatteryWidgetCard(
     battery: BatterySnapshot,
+    livePolling: Boolean = false,
     modifier: Modifier = Modifier
 ) {
     val palette = LocalStandByPalette.current
@@ -331,7 +332,7 @@ fun BatteryWidgetCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = "POWER",
+                    text = if (livePolling) "POWER · 3S" else "POWER",
                     style = TextStyle(fontSize = 11.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.5.sp),
                     color = ringColor
                 )

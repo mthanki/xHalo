@@ -509,6 +509,13 @@ fun SettingsScreen(
                         }
                     }
                     GroupDivider()
+                    SwitchListItem(
+                        headline = "Live battery polling (3s)",
+                        supporting = "Refreshes W, mA & V every 3 s while StandBy is awake. Turn off after testing to save battery.",
+                        checked = settings.standByLiveBatteryPoll,
+                        onCheckedChange = { scope.launch { repository.setStandByLiveBatteryPoll(it) } }
+                    )
+                    GroupDivider()
                     Text(
                         text = "Widget card order",
                         modifier = Modifier.padding(start = 16.dp, top = 12.dp, bottom = 4.dp),

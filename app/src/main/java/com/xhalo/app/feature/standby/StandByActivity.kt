@@ -98,8 +98,24 @@ class StandByActivity : ComponentActivity() {
             XHaloTheme {
                 val settings by app.settingsRepository.settingsFlow.collectAsState(initial = currentSettings)
                 val alarm by app.alarmMonitor.nextAlarmFlow.collectAsState(initial = app.alarmMonitor.readCurrentAlarm())
-                val battery by app.batteryMonitor.batteryFlow.collectAsState(initial = app.batteryMonitor.readSnapshot())
+                val batteryBroadcast by app.batteryMonitor.batteryFlow.collectAsState(initial = app.batteryMonitor.readSnapshot())
+                var polledBattery by remember { mutableStateOf<com.xhalo.app.core.battery.BatterySnapshot?>(null) }
                 val autoDark by lightMonitor.isDark.collectAsState()
+
+                // Optional 3s live battery poll for power measurement (paused when idle/blacked out or disabled)
+                LaunchedEffect(settings.standByLiveBatteryPoll, isBlackedOut) {
+                    if (!settings.standByLiveBatteryPoll) {
+                        polledBattery = null
+                        return@LaunchedEffect
+                    }
+                    if (!isBlackedOut) {
+                        while (true) {
+                            polledBattery = app.batteryMonitor.readSnapshot()
+                            delay(3_000L)
+                        }
+                    }
+                }
+                val battery = if (settings.standByLiveBatteryPoll) (polledBattery ?: batteryBroadcast) else batteryBroadcast
 
                 LaunchedEffect(settings) {
                     currentSettings = settings

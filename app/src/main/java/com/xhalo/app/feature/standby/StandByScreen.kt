@@ -369,7 +369,10 @@ fun StandByScreen(
                                                     onOpenNativeAlarm()
                                                 }
                                             )
-                                            WidgetCardType.BATTERY -> BatteryWidgetCard(battery = battery)
+                                            WidgetCardType.BATTERY -> BatteryWidgetCard(
+                                                battery = battery,
+                                                livePolling = settings.standByLiveBatteryPoll
+                                            )
                                             WidgetCardType.TIMER -> TimerWidgetCard(
                                                 timer = timerState,
                                                 onSelectPreset = { mins ->
