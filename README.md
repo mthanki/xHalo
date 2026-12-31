@@ -2,6 +2,19 @@
 
 A lightweight, offline-first, privacy-first Android modular utilities app (**Kotlin + Jetpack Compose + Material 3**) with **zero runtime permissions** across all v1 utilities.
 
+[![Download Latest APK](https://img.shields.io/badge/Download-Latest%20APK-3B82F6?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mthanki/xHalo/releases/latest)
+
+## How to Install on Android (Easy, No Play Store Needed)
+1. **Tap the button above** (or open [**Releases**](https://github.com/mthanki/xHalo/releases/latest)) and tap **`xHalo-latest.apk`** to download it.
+2. Open the downloaded file from your **Notifications** or **Downloads** folder.
+3. If Android asks *"Allow installing unknown apps?"*, tap **Settings → Allow from this source**, go back, and tap **Install**. Done!
+
+> **Note:** Android shows a standard warning for apps installed outside the Play Store — totally normal. XHalo asks for **zero** runtime permissions, zero ads, and zero trackers.
+>
+> **Want automatic updates?** Install [Obtainium](https://github.com/ImranR98/Obtainium) and add `https://github.com/mthanki/xHalo`.
+
+Every push to `main` automatically builds and updates [**Releases → latest**](https://github.com/mthanki/xHalo/releases/latest) via GitHub Actions.
+
 ## Implemented Utilities
 
 ### 1. StandBy Desk Clock (`feature/standby/`)
@@ -31,4 +44,7 @@ A lightweight, offline-first, privacy-first Android modular utilities app (**Kot
 ```powershell
 .\gradlew.bat assembleRelease   # R8-minified, resource-shrunk release APK (~1.2 MB)
 ```
-Output: `app/build/outputs/apk/release/app-release.apk` (currently signed with the local debug keystore for direct `adb` sideloading; swap in a private release keystore before store publishing).
+Output: `app/build/outputs/apk/release/app-release.apk` (currently signed with the local debug keystore for direct `adb` sideloading; GitHub Actions signs releases via repository secrets).
+
+## License
+Licensed under the **MIT License** — see [LICENSE](LICENSE).
